@@ -1,6 +1,6 @@
 # ✈️ Optimisation des Revenus & Stratégie Prix : Le Marché Aérien Indien
 
-## 📖 Le "Case Study" : Pourquoi votre billet d'avion est-il plus cher aujourd'hui ?
+## 📖 Pourquoi votre billet d'avion est-il plus cher aujourd'hui ?
 Imaginez deux passagers assis côte à côte sur le vol Delhi-Mumbai. L'un a payé **5 000 ₹**, l'autre **45 000 ₹**. Pourquoi une telle différence ? 
 
 Ce projet n'est pas qu'une simple analyse de données ; c'est une immersion dans les coulisses du **Revenue Management**. À travers l'étude de 300 000 vols, j'ai cherché à percer les secrets des algorithmes qui dictent les prix. Ma mission : transformer des données brutes en une stratégie actionnable pour maximiser le remplissage tout en protégeant les marges.
@@ -33,7 +33,7 @@ Ce projet n'est pas qu'une simple analyse de données ; c'est une immersion dans
 ## 📊 Analyses & Storytelling
 
 ### 1. La traque du point d'inflexion
-Pour une compagnie, chaque siège vide au décollage est une perte sèche. Nous avons identifié que la psychologie du voyageur change radicalement à **J-15**. C'est ici que l'urgence prend le pas sur le budget.
+Pour une compagnie, chaque siège vide au décollage est une perte sèche. J'ai identifié que la psychologie du voyageur change radicalement à **J-15**. C'est ici que l'urgence prend le pas sur le budget.
 
 ![Courbe de réservation](./img/courbe_prix.png)
 *Graphique 1 : La courbe de Yield Management montrant l'accélération tarifaire à l'approche du départ.*
